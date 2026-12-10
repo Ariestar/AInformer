@@ -8,6 +8,15 @@
 - GitHub Changelog — https://github.blog/changelog/feed/
 - Hugging Face Blog — https://huggingface.co/blog/feed.xml
 - Microsoft Research — https://www.microsoft.com/en-us/research/feed/
+- DeepSeek（公众号）— https://wechat2rss.bestblogs.dev/feed/1709da4f538d4ce4fb6d7a8ba1a5a1c297919601.xml
+- 月之暗面 Kimi（公众号）— https://wechat2rss.bestblogs.dev/feed/c5c43d4bc17bae656763859ed0903bb6314ec6fe.xml
+- 智谱（公众号）— https://wechat2rss.bestblogs.dev/feed/433d2134dca54d80804daf32e8be546155be3300.xml
+- MiniMax 稀宇科技（公众号）— https://wechat2rss.bestblogs.dev/feed/00306b171f754d463b28cf83f3ba086ad009b430.xml
+- 阶跃星辰（公众号）— https://wechat2rss.bestblogs.dev/feed/3e2714d06aa36142e8ed6b3f4e5cf9090a069dd2.xml
+- 腾讯混元（公众号）— https://wechat2rss.bestblogs.dev/feed/306ce19a1ca590c9c2df781789e828d1acfa1356.xml
+- 百度文心（公众号）— https://wechat2rss.bestblogs.dev/feed/d0767d885e6ba213344fb0c0408c51331e23a994.xml
+- 字节跳动Seed（公众号）— https://wechat2rss.bestblogs.dev/feed/6efd40bb335d2037f365d284cb5e00f0843e737e.xml
+- 魔搭ModelScope社区（公众号）— https://wechat2rss.bestblogs.dev/feed/d993a885260f96057b9a4c96212cb2c95bb5054b.xml
 
 ## 媒体
 
@@ -18,6 +27,8 @@
 - Datawhale — https://wechat2rss.bestblogs.dev/feed/ea0dd8bddfe4fbfb32eaa81a1e1b628d45e97a80.xml
 - 数字生命卡兹克 — https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml
 - 赛博禅心 — https://wechat2rss.bestblogs.dev/feed/752c31ca0446b837339463fc5440539e20267d2f.xml
+- 葬AI — https://wechat2rss.bestblogs.dev/feed/1246d10fc107e600ae8897ec3dcb9be31cda79d7.xml
+- AI产品阿颖 — https://wechat2rss.bestblogs.dev/feed/5000fe62390006b10eef8a737d89c478611994a7.xml
 - 腾讯技术工程 — https://wechat2rss.bestblogs.dev/feed/1e0ac39f8952b2e7f0807313cf2633d25078a171.xml
 
 ## 聚合

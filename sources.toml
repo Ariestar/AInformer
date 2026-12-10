@@ -208,10 +208,76 @@ url = "https://daily.juya.uk/rss.xml"
 # OPML 清单：github.com/ginobefun/BestBlogs/blob/main/opml/bestblogs_wechat2rss_opml_all.opml
 # （共 375 个号，含 AI 前线、AI 科技评论等，需要时从里面加）
 #
-# 内容本身是一手的（这些号自己采写），所以 tier 仍是 media；
-# 但传输层是第三方转换，**转换器挂了是静默的** —— 表现为源长期零新增。
+# 内容本身是一手的（这些号自己采写），所以媒体号 tier 仍是 media；
+# 厂商自己的公众号（如 DeepSeek）内容即一手事实，tier 用 official。
+# 但传输层都是第三方转换，**转换器挂了是静默的** —— 表现为源长期零新增。
 # health.py 的"连续 3 次零新增"就是为这种情况准备的，别把它当误报。
 # 每个 feed 只给最近 10 篇，且内嵌全文 HTML（单个 0.3–1.6 MB），抓取会慢一些。
+
+[[source]]
+id = "deepseek"
+name = "DeepSeek"
+tier = "official"
+weight = 1.0
+# 深度求索官方公众号，发布模型与开源动态的第一现场。
+url = "https://wechat2rss.bestblogs.dev/feed/1709da4f538d4ce4fb6d7a8ba1a5a1c297919601.xml"
+
+[[source]]
+id = "moonshot_kimi"
+name = "月之暗面 Kimi"
+tier = "official"
+weight = 0.9
+url = "https://wechat2rss.bestblogs.dev/feed/c5c43d4bc17bae656763859ed0903bb6314ec6fe.xml"
+
+[[source]]
+id = "zhipu"
+name = "智谱"
+tier = "official"
+weight = 0.9
+url = "https://wechat2rss.bestblogs.dev/feed/433d2134dca54d80804daf32e8be546155be3300.xml"
+
+[[source]]
+id = "minimax"
+name = "MiniMax 稀宇科技"
+tier = "official"
+weight = 0.9
+url = "https://wechat2rss.bestblogs.dev/feed/00306b171f754d463b28cf83f3ba086ad009b430.xml"
+
+[[source]]
+id = "stepfun"
+name = "阶跃星辰"
+tier = "official"
+weight = 0.85
+url = "https://wechat2rss.bestblogs.dev/feed/3e2714d06aa36142e8ed6b3f4e5cf9090a069dd2.xml"
+
+[[source]]
+id = "tencent_hunyuan"
+name = "腾讯混元"
+tier = "official"
+weight = 0.9
+url = "https://wechat2rss.bestblogs.dev/feed/306ce19a1ca590c9c2df781789e828d1acfa1356.xml"
+
+[[source]]
+id = "baidu_ernie"
+name = "百度文心"
+tier = "official"
+weight = 0.9
+url = "https://wechat2rss.bestblogs.dev/feed/d0767d885e6ba213344fb0c0408c51331e23a994.xml"
+
+[[source]]
+id = "bytedance_seed"
+name = "字节跳动Seed"
+tier = "official"
+weight = 0.9
+url = "https://wechat2rss.bestblogs.dev/feed/6efd40bb335d2037f365d284cb5e00f0843e737e.xml"
+
+[[source]]
+id = "modelscope"
+name = "魔搭ModelScope社区"
+tier = "official"
+weight = 0.7
+# 阿里魔搭社区官方号，模型与数据集发布为主。
+url = "https://wechat2rss.bestblogs.dev/feed/d993a885260f96057b9a4c96212cb2c95bb5054b.xml"
 
 [[source]]
 id = "jiqizhixin"
@@ -250,6 +316,22 @@ tier = "media"
 weight = 0.6
 # 个人号，观点为主，不是事实依据。他也是 AIHOT 的作者。
 url = "https://wechat2rss.bestblogs.dev/feed/ff621c3e98d6ae6fceb3397e57441ffc6ea3c17f.xml"
+
+[[source]]
+id = "zangai"
+name = "葬AI"
+tier = "media"
+weight = 0.6
+# 个人号，观点为主。不在 BestBlogs OPML 里，来自 Qiaomu Reader 的补充清单（同一实例）。
+url = "https://wechat2rss.bestblogs.dev/feed/1246d10fc107e600ae8897ec3dcb9be31cda79d7.xml"
+
+[[source]]
+id = "ai_ying"
+name = "AI产品阿颖"
+tier = "media"
+weight = 0.6
+# 个人号，AI 产品与创业视角，观点为主。
+url = "https://wechat2rss.bestblogs.dev/feed/5000fe62390006b10eef8a737d89c478611994a7.xml"
 
 [[source]]
 id = "cyberzen"
